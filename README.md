@@ -44,9 +44,9 @@
 
 ### 移动端
 
-| 首页 | 详情 | 发布 | 搜索 | 我的发布 |
-| --- | --- | --- | --- | --- |
-| ![移动首页](docs/screenshots/16_mobile_home.png) | ![移动详情](docs/screenshots/17_mobile_detail.png) | ![移动发布](docs/screenshots/18_mobile_publish.png) | ![移动搜索](docs/screenshots/19_mobile_search.png) | ![移动我的发布](docs/screenshots/20_mobile_mine.png) |
+| 首页 | 详情 | 发布 | 搜索 | 我的发布 | 发布成功 |
+| --- | --- | --- | --- | --- | --- |
+| ![移动首页](docs/screenshots/16_mobile_home.png) | ![移动详情](docs/screenshots/17_mobile_detail.png) | ![移动发布](docs/screenshots/18_mobile_publish.png) | ![移动搜索](docs/screenshots/19_mobile_search.png) | ![移动我的发布](docs/screenshots/20_mobile_mine.png) | ![移动发布成功](docs/screenshots/21_mobile_publish_success.png) |
 
 ## 1. 项目简介
 
