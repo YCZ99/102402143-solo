@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>归物 · 单元测试</title>
+  <link rel="stylesheet" href="vendor/qunit/qunit.css">
+  <style>
+    body { margin: 0; background: #f6f8fb; color: #0f172a; font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; }
+    .test-header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .test-header h1 { margin: 0; font-size: 20px; }
+    .test-header p { margin: 4px 0 0; color: #64748b; font-size: 13px; }
+    .test-header a { color: #2563eb; text-decoration: none; font-weight: 600; font-size: 14px; }
+    .test-shell { max-width: 1100px; margin: 0 auto; padding: 18px 20px 40px; }
+    #qunit { margin-top: 0; }
+    #qunit-header { background: #0f172a; color: #fff; border-radius: 14px 14px 0 0; }
+    #qunit-testrunner-toolbar { background: #f8fafc; border-bottom: 1px solid #e2e8f0; }
+    #qunit-tests { border-radius: 0 0 14px 14px; overflow: hidden; }
+    #qunit-tests > li { border-bottom: 1px solid #e2e8f0; }
+    #qunit-tests .fail { background: #fef2f2; }
+    .qunit-note { color: #64748b; font-size: 12px; margin-top: 14px; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <header class="test-header">
+    <div>
+      <h1>归物 · 单元测试</h1>
+      <p>QUnit 2.24.1 · 在真实浏览器中运行，覆盖纯函数、表单校验、筛选排序与 localStorage 存储。</p>
+    </div>
+    <a href="../index.html#/home">← 返回归物应用</a>
+  </header>
+  <main class="test-shell">
+    <div id="qunit"></div>
+    <div id="qunit-fixture"></div>
+    <p class="qunit-note">运行方式：用 Chrome / Edge 打开本文件即可。页面加载后会自动运行全部测试，不需要安装 Node.js 或构建工具。</p>
+  </main>
+  <script src="vendor/qunit/qunit.js"></script>
+  <script src="../js/core.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="test-core.js"></script>
+</body>
+</html>
